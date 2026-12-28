@@ -26,8 +26,8 @@ Informatizar o controle de acervo, clientes e circulação de livros via termina
 ## Instalação e Execução
 1. Clone o repositório e instale as dependências:
    ```bash
-   git clone <URL_DO_REPOSITORIO>
-   cd bookstore-manager-cli
+   git clone https://github.com/xb1gd4ddy/BookStore_Manager_CLI_EliveltonAguiar_T6.git
+   cd BookStore_Manager_CLI_EliveltonAguiar_T6
    npm install
    ```
 2. Crie um arquivo `.env` na raiz baseado no `.env.example` e preencha suas credenciais do PostgreSQL:
